@@ -1,11 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-  <!-- Background layer (blue-purple gradient from icon) -->
-  <background android:drawable="@color/ic_launcher_bg"/>
-  
-  <!-- Foreground layer (SwiftFloris icon PNG) -->
-  <foreground android:drawable="@drawable/ic_swiftfloris_foreground"/>
-  
-  <!-- Monochrome layer (for modern Android devices) -->
-  <monochrome android:drawable="@drawable/ic_floris_monochrome"/>
+    <background android:drawable="@color/ic_launcher_background"/>
+    <foreground android:drawable="@mipmap/ic_launcher_foreground"/>
+    <monochrome android:drawable="@mipmap/ic_launcher_monochrome"/>
 </adaptive-icon>
